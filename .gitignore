@@ -1,0 +1,35 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# .NET Build output
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE Files
+.vs/
+.vscode/
+*.swp
+*.swo
+
+# Node / Frontend Build output
+node_modules/
+dist/
+build/
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# Local configuration & logs
+*.log
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
